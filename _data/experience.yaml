@@ -3,7 +3,7 @@ experiences:
 - place: "Samsung Electronics"
   time: "Mar 2025 - Present"
   title: "Staff Engineer"
-  subtitle: "RX Division, Physical AI Lab (Jul 2026 - Present); MX Division, Visual Solution Team, Visual AI Group (Mar 2025 - Jun 2026)"
+  subtitle: "RX Division, Physical AI Lab (Jul 2026 - Present);<br/>MX Division, Visual Solution Team, Visual AI Group (Mar 2025 - Jun 2026)"
   category: "work"
 
 - place: "LG AI Research"
@@ -12,17 +12,17 @@ experiences:
   subtitle: "Vision Lab"
   category: "work"
 
-- place: "Hanyang University"
-  time: "Mar 2018 - Feb 2025"
-  title: "M.S. / Ph.D. in Electrical Engineering"
-  subtitle: "Signal Processing & Artificial Intelligence Lab"
-  category: "school"
-
 - place: "Kakao Mobility"
   time: "Mar-Aug 2021"
   title: "Machine Learning Engineer, Intern"
   subtitle: "Autonomous driving development team"
   category: "work"
+
+- place: "Hanyang University"
+  time: "Mar 2018 - Feb 2025"
+  title: "M.S. / Ph.D. in Electrical Engineering"
+  subtitle: "Signal Processing & Artificial Intelligence Lab"
+  category: "school"
 
 - place: "Hanyang University"
   time: "Mar 2014 - Feb 2018"
