@@ -2,6 +2,7 @@ source:
 destination: /_site
 includes: /_includes
 url: "https://rasd3.github.io/"
+baseurl: ""
 
 collections:
   projects:

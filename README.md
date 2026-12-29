@@ -1,29 +1,27 @@
-# Martin Saveski's Website
+# Yecheol Kim's Website
 
-## Updates guide
-Change one of the files in `_data`, unless you are changing the look of the website.
+## Local preview and publishing
 
-Test changes with:
-```
-jekyll serve
-```
+Edit the site content, then build locally with the GitHub Pages Jekyll image from the repository root:
 
-Push to the ML web directory:
-```
-rm -rf public_html
-mkdir public_html
-```
-```
-./__deploy.sh
+```bash
+docker run --rm --user "$(id -u):$(id -g)" \
+  -v "$PWD:/workspace" \
+  -e GITHUB_WORKSPACE=/workspace \
+  -e INPUT_SOURCE=. \
+  -e INPUT_DESTINATION=_site \
+  -e GITHUB_REPOSITORY=rasd3/rasd3.github.io \
+  -e GITHUB_API_URL=https://api.github.com \
+  ghcr.io/actions/jekyll-build-pages:v1.0.13
 ```
 
-More info on the [Media Lab wiki](http://wiki.media.mit.edu/view/Necsys/WebPagePersonal).
+Serve the generated website locally:
 
-**Stanford links**
-- Use fetch!
-- [Basic WWW for Individual Users](https://uit.stanford.edu/service/web/centralhosting/howto_user)
-- [AFS File Transfer](https://uit.stanford.edu/service/afs/file-transfer/macintosh)
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
+```
 
+Review the changes at http://127.0.0.1:8000/ before committing and publishing to the `master` branch. GitHub Pages builds and publishes the website automatically after the branch is updated.
 
 ## External Libraries
 - Framework: [Jekyll](http://jekyllrb.com/)
