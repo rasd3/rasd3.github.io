@@ -1,5 +1,10 @@
 papers:
 
+  - title: "Resilient Sensor Fusion under Adverse Sensor Failures via Multi-Modal Expert Fusion"
+    authors: "Konyul Park<sup>‡</sup>, <b>Yecheol Kim<sup>‡</sup></b>, Daehun Kim, and Jun Won Choi"
+    venue: "CVPR'2025: IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2025."
+    selected: y
+
   - title: "Semi-Supervised Domain Adaptation Using Target-Oriented Domain Augmentation for 3D Object Detection"
     authors: "<b>Yecheol Kim<sup>‡</sup></b>, Junho Lee<sup>‡</sup>, Changsoo Park, Hyoungwon Kim, Inho Lim, Christopher Chang, and Jun Won Choi"
     venue: "T-IV'2024: IEEE Transactions on Intelligent Vehicles, 2024, (Impact Factor: 8.2)"
